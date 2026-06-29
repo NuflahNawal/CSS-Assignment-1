@@ -1,0 +1,76 @@
+body{
+    background-color: rgb(177, 211, 185);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+.boxes{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 100px;
+
+}
+
+h1{
+    color: rgb(26, 49, 44);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 3em;
+    text-align: center;
+    margin-top: 40px;
+    letter-spacing: 2px;
+}
+
+.box1{
+    flex: 1;
+    color: rgb(197, 179, 211);
+    font-size: 19px; 
+    width: 350px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 20px;
+    box-shadow: #EEEEEE;
+    height: 200px;
+    text-align: justify;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.box2{
+    color: rgb(47, 160, 132);
+    width: 350px;
+    height: 200px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 20px;
+    flex: 1;
+    box-shadow: #EEEEEE;
+    text-align: justify;
+    font-size: 19px;
+}
+
+.box3{
+    color: rgb(236, 182, 95);
+    width: 350px;
+    height: 200px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 20px;
+    flex: 1;
+    box-shadow: #EEEEEE;
+    text-align: justify;
+    font-size: 19px;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
